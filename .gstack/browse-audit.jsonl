@@ -1,0 +1,6 @@
+{"ts":"2026-11-19T20:41:19.400Z","cmd":"goto","args":"http://127.0.0.1:5174","origin":"http://127.0.0.1:5174/","durationMs":275,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-11-19T20:41:19.460Z","cmd":"viewport","args":"1440x1000","origin":"http://127.0.0.1:5174/","durationMs":8,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-11-19T20:41:19.613Z","cmd":"screenshot","args":"--selector .header /tmp/elias-text-header.png","origin":"http://127.0.0.1:5174/","durationMs":102,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-11-19T20:41:19.668Z","cmd":"viewport","args":"375x812","origin":"http://127.0.0.1:5174/","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-11-19T20:41:20.291Z","cmd":"click","args":"[data-lang=ta]","origin":"http://127.0.0.1:5174/","durationMs":577,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-11-19T20:41:20.338Z","cmd":"js","args":"JSON.stringify({logo:document.querySelector(\".text-logo\").textContent,overflow:document.documentElement.scrollWidth>innerWidth})","origin":"http://127.0.0.1:5174/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
